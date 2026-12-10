@@ -1,3 +1,5 @@
+GitHub learning experiment December 2026
+
 # Hi there, I'm [mykl]! 👋
 
 ![Banner Image](computational economics)
